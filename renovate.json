@@ -69,14 +69,6 @@
   ],
   "packageRules": [
     {
-      "description": "A new Python tool, or a headscale or Tailscale release for the VM suite, waits three days before its pull request: both run in CI, and a bad release is usually withdrawn within that time. The shared preset already holds back GitHub Actions and npm packages the same way.",
-      "matchDatasources": [
-        "github-releases",
-        "pypi"
-      ],
-      "minimumReleaseAge": "3 days"
-    },
-    {
       "description": "One version of each Python tool everywhere: the workflows and the test image move in one pull request.",
       "matchDatasources": [
         "pypi"
